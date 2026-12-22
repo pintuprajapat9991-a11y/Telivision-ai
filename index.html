@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#176b61"><link rel="manifest" href="manifest.json">
+<title>TileVision AI</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand">▦ TileVision <span>AI</span></div><p>Preview tiles and stones in your space</p></header>
+<main>
+<section class="hero"><h1>See your space transformed.</h1><p>Upload a tile photo and a photo of your room to imagine the finish.</p></section>
+<section class="panel">
+<h2>1. Add your photos</h2>
+<div class="uploads">
+<label class="upload"><strong>Tile / Stone photo</strong><small>Marble, granite, ceramic or any tile</small><input id="tile" type="file" accept="image/*"><div class="preview" id="tilePreview">＋<br>Choose tile photo</div></label>
+<label class="upload"><strong>Room / Area photo</strong><small>Choose a clear photo of the space</small><input id="room" type="file" accept="image/*"><div class="preview" id="roomPreview">＋<br>Choose room photo</div></label>
+</div>
+<h2>2. Where should the tile go?</h2>
+<select id="area"><option>Floor</option><option>Stairs</option><option>Bathroom floor and walls</option><option>Kitchen backsplash</option><option>Wall</option><option>Parking</option></select>
+<button id="generate">Generate AI Preview ✨</button>
+<p class="note" id="status">Choose both photos to get started.</p>
+</section>
+<section class="panel"><h2>Your preview</h2><div id="result" class="result">Your generated design will appear here.</div><p class="note">AI preview is a visualization, not a measurement or installation guarantee. Confirm tile size, pattern and quantity before purchase.</p></section>
+</main>
+<footer>TileVision AI · First mobile prototype</footer>
+<script src="app.js"></script>
+</body></html>
